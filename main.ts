@@ -2,9 +2,10 @@
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: MIGRANT INK, a
-// spot-the-difference game where a wrong click moves an unfound difference, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
+// judge reads, with the vendored make.fun library. This entry is MIGRANT INK: mark each
+// difference now, or a wrong click moves it to a new hiding place. Five worlds, fifteen cases,
+// one hundred twenty differences, a migration forecast and a priced hint/bank/press-on call.
+// The Curator Moth does the carrying; the player does the remembering, faster than it flees.
 // (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
 // in screenshots/ (the first by name is the cover) and run it.
 //

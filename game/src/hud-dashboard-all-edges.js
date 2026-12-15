@@ -22,7 +22,7 @@ export function drawHud(ctx, state, t) {
   // top row chips
   panelBox(ctx, 16, 10, 372, 44, '#1b2748');
   text(ctx, 'MIGRANT INK', 32, 26, 24, '#ffd23f');
-  text(ctx, `Case ${spec.index + 1}/15 · ${state.world.name}`, 32, 46, 15, '#cfe0ff', 'left', 700);
+  text(ctx, `Case ${spec.index + 1}/15 · ${state.world.name} · ${state.world.keeper}`, 32, 46, 15, '#cfe0ff', 'left', 700);
   panelBox(ctx, 404, 10, 472, 44, '#1b2748');
   text(ctx, `FOUND ${found}/${total} · ${remaining} REMAIN`, 640, 26, 23, '#ffffff', 'center');
   text(ctx, '●'.repeat(found) + '○'.repeat(remaining), 640, 46, 15, '#ffd23f', 'center');
@@ -41,7 +41,7 @@ export function drawHud(ctx, state, t) {
   const by = 578, bh = 124;
   panelBox(ctx, 16, by, 384, bh, '#1b2748');
   const intent = mothIntent(state);
-  text(ctx, 'MIGRATION FORECAST', 32, by + 22, 17, '#ef5d8f');
+  text(ctx, `MIGRATION FORECAST · ${remaining} STILL HIDING`, 32, by + 22, 17, '#ef5d8f');
   if (intent) {
     text(ctx, `Next wrong click moves 1 of ${remaining} unfound`, 32, by + 48, 17, '#ffffff', 'left', 700);
     text(ctx, `to ${intent.zone}.`, 32, by + 72, 17, '#ffd23f', 'left', 700);
